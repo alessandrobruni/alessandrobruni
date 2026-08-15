@@ -11,7 +11,7 @@ the data matters, not just how to move it. That's the bridge I bring to every sy
 
 ### What I work with
 
-`Java` · `Apache Spark` · `SQL` (Oracle, Microsoft SQL Server, PostgreSQL) · `Python` (working)
+`Java` · `SpringBoot` · `SpringBatch` · `Apache Spark` · `SQL` (Oracle, Microsoft SQL Server, PostgreSQL) · `Python` (working)
 
 `AWS (EKS, RDS, S3)` · `Azure (AKS, Key Vault, Blob Storage)` · `Kubernetes` · `Docker` · `Terraform` · `CI/CD`
 
