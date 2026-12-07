@@ -20,12 +20,12 @@ the data matters, not just how to move it. That's the bridge I bring to every sy
 ### A few things I've delivered
 
 - ⚡ Took a production Spark ETL over **41M rows from ~40 minutes to ~8 minutes** — while running it
-  on **half the hardware** (8 cores / 32 GB, down from 16 / 64). No distributed cluster: standalone
+  on **half the hardware** (8 cores / 32 GB, down from 16 cores / 64 GB). No distributed cluster: standalone
   Spark against a transactional database. The win came from engineering within the constraints,
-  not from throwing hardware at it.
-- 🏗️ Designed and built a customer-performance datamart from the ground up, processing
+  not from throwing hardware at it, benchmarked on production-sized data.
+- 🏗️ Designed and built a corporate-performance datamart from the ground up, processing
   **200M+ rows in ~30 minutes** in production.
-- ☁️ Drove the **first AWS→Azure microservice migration** in my area — Terraform IaC, AKS,
+- ☁️ Laid the groundwork for the **first AWS→Azure microservice migration** in my area — Terraform IaC, AKS,
   Workload Identity, Key Vault — clean because the service followed hexagonal architecture,
   so the domain code never moved.
 
